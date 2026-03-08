@@ -1,0 +1,26 @@
+img {
+    width: 100px;
+    border-radius: 50px;
+    float: left;
+    margin-right: 10px;
+}
+
+.career {
+    font-weight: bold;
+    font-size: 50px;
+    color: aqua;
+}
+
+/*this bit of code is part of what you use to add an image background. 
+pay attention to use of*/
+
+#hero{
+    background-image: url(family.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    align-content: center;
+    height: 80vh;
+}
+
+    
